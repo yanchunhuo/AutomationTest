@@ -1,8 +1,10 @@
+<!--
 ### [感谢Swiftproxy]()
 Swiftproxy：提供覆盖全球 220+ 个地区的 9000 万+ 真实住宅 IP，支持动态和静态住宅代理，可帮助自动化测试项目模拟不同地区的真实网络访问环境，测试地域限制内容及跨地区网站访问。支持 HTTP(S)、SOCKS5 协议，并提供免费试用。使用优惠码 PROXY90 可享 9 折优惠。
 <a href="https://www.swiftproxy.net/?ref=automationtest" target="_blank">
     <img src="https://github.com/yanchunhuo/resources/blob/master/1.png" alt="Swiftproxy">
 </a>
+-->
 
 # [自动化测试]()
 
